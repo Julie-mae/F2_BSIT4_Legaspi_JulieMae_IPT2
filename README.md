@@ -2,9 +2,9 @@
 
 ## Student Information
 
-**Student Name:** Juliemae Legaspi
+Student Name: Juliemae Legaspi
 
-**Course and Section:** BSIT - 4th Year
+Course and Section: BSIT - 4th Year
 ## Project Description
 
 This project is a personal portfolio website created as part of the
