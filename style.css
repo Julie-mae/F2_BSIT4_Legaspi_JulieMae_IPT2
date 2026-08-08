@@ -535,6 +535,47 @@ nav a:hover {
 }
 
 
+
+/* Skill Level */
+
+.skill-level {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 6px 12px;
+
+    background: #e8f5ee;
+
+    color: #16a34a;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+/* Skills Summary */
+
+.skills-summary {
+    margin-top: 25px;
+    padding: 25px;
+    background: #f1f8ff;
+    border-radius: 10px;
+    border-left: 5px solid #1565c0;
+}
+
+.skills-summary h3 {
+    color: #16a34a;
+    margin-bottom: 10px;
+}
+
+.skills-summary p {
+    color: #52606d;
+    line-height: 1.6;
+}
+
 /* ========================================
    CONTACT
 ======================================== */
