@@ -384,6 +384,25 @@ nav a:hover {
 }
 
 
+/* Student Information */
+
+.student-info {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f1f8ff;
+    border-left: 5px solid #16a34a;
+    border-radius: 8px;
+}
+
+.student-info p {
+    margin-bottom: 8px;
+    color: #52606d;
+}
+
+.student-info strong {
+    color: #1565c0;
+}
+
 .about-icon {
 
     min-width: 170px;
