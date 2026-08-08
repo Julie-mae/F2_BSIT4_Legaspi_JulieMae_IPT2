@@ -403,6 +403,26 @@ nav a:hover {
     color: #1565c0;
 }
 
+/* About Me Highlight */
+
+.about-highlight {
+    margin-top: 20px;
+    padding: 20px;
+    background: #eaf8f0;
+    border-radius: 8px;
+    border: 1px solid #16a34a;
+}
+
+.about-highlight h3 {
+    color: #1565c0;
+    margin-bottom: 8px;
+}
+
+.about-highlight p {
+    color: #52606d;
+    line-height: 1.6;
+}
+
 .about-icon {
 
     min-width: 170px;
